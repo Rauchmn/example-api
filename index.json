@@ -4,12 +4,11 @@
     "abc": "def",
     "data": [
         {
-            "name": "Peter James"
-        },
-        {
+            "name": "Peter James",
+            "age": 23,
             "passions": [
-                "Python",
-                "JavaScript"
+                "JavaScript",
+                "Python"
             ]
         }
     ],
