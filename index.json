@@ -1,0 +1,18 @@
+{
+    "123": 456,
+    "foo": "bar",
+    "abc": "def",
+    "data": [
+        {
+            "name": "Peter James"
+        },
+        {
+            "passions": [
+                "Python",
+                "JavaScript"
+            ]
+        }
+    ],
+    "isJSON": true,
+    "isPython": false
+}
