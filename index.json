@@ -2,16 +2,6 @@
     "123": 456,
     "foo": "bar",
     "abc": "def",
-    "data": [
-        {
-            "name": "Peter James",
-            "age": 23,
-            "passions": [
-                "JavaScript",
-                "Python"
-            ]
-        }
-    ],
     "isJSON": true,
     "isPython": false
 }
